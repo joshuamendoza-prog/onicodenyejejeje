@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OniCode</title>
+    <link rel="icon" type="image/png" href="../imagenes/logoweb.png">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style-PRINCIPAL.css">
+</head>
+<body>
+
+    <!-- Fondo -->
+    <div class="cyber-grid"></div>
+
+    <!-- Logo -->
+    <header class="cyber-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="../imagenes/logoweb.png" class="logo-img">
+                    <span class="logo-text">OniCode | Inicio</span>
+                </div>
+                <nav class="cyber-nav">
+                    <a href="#" class="nav-btn">Inicio</a>
+                    <a href="EQUIPOS.html" class="nav-btn">Equipos e Inventario</a>
+                    <a href="SERVICIOS.html" class="nav-btn">Servicios</a>
+                    <a href="FINANZAS.html" class="nav-btn">Finanzas</a>
+                    <a href="REPORTES.html" class="nav-btn">Reportes</a>
+                </nav>
+                <div class="auth-buttons">
+                    <a href="Contacto.html" class="btn-contact">Contáctanos</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- CARRUSEL -->
+    <section class="hero-carousel">
+        <div class="container-fluid px-0">
+            <div class="carousel-wrapper">
+                <div class="neon-frame"></div>
+                <div class="floating-character" id="floatingCharacter">
+                    <img src="../imagenes/personaje.png">
+                </div>
+                <div id="cyberCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="carousel-bg" style="background-image: url('../imagenes/bg1.png'); background-color: #1a1a2a;"></div>
+                            <div class="carousel-caption-cyber">
+                                <h1 class="glitch" data-text="OniCode">OniCode</h1>
+                                <h2 class="neon-sub">初浩气</h2>
+                                <h3 class="neon-pink">Centros de servicios tecnologicos</h3>
+                                <p class="lead">gestionar de forma eficiente, segura e innovadora</p>
+                                <a href="sabermas.html" class="btn-cyber-big">Saber mas<i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="carousel-bg" style="background-image: url('../imagenes/bg2.png'); background-color: #2a1a3a;"></div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="carousel-bg" style="background-image: url('../imagenes/bg3.png'); background-color: #3a1a4a;"></div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#cyberCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#cyberCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN PRINCIPAL -->
+    <section class="main-content">
+        <div class="container">
+           <div class="row g-4 align-items-start">
+		   
+                <!-- EQUIPO-->
+                <div class="col-lg-4">
+                    <div class="cyber-card">
+                        <h2 class="section-title">EQUIPO <i class="fas fa-chevron-right"></i></h2>
+                        <div class="team-list" id="teamMain">
+						  <div class="team-member">
+                                <div class="avatar big">
+                                    <img src="../imagenes/character2.png">
+                                </div>
+                                <div class="member-info">
+                                    <h4>Joshyy el jefaso >:D</h4>
+                                    <p>Desarrollador web</p>
+                                </div>
+                            </div>
+                        </div>
+                            <div class="team-member">
+                                <div class="avatar big">
+                                    <img src="../imagenes/character1.png">
+                                </div>
+                                <div class="member-info">
+                                    <h4>Ely :b</h4>
+                                    <p>Diseñadora web</p>
+                                </div>
+                            </div> 
+							
+                        <div class="team-extra" id="teamExtra">
+                            <div class="team-member">
+                                <div class="avatar medium">
+                                    <img src="../imagenes/character3.jpeg" alt="Kira">
+                                </div>
+                                <div class="member-info">
+                                    <h4>Emiliano </h4>
+                                    <p>Administración y operación del centro </p>
+                                </div>
+                            </div>
+                            <div class="team-member">
+                                <div class="avatar medium">
+                                    <img src="../imagenes/character4.png" alt="Zack">
+                                </div>
+                                <div class="member-info">
+                                    <h4>Sara </h4>
+                                    <p>Mercadotecnia y publicidad</p>
+                                </div>
+                            </div> 
+                            <div class="team-member">
+                                <div class="avatar medium">
+                                    <img src="../imagenes/character5.png" alt="Mia">
+                                </div>
+                                <div class="member-info">
+                                    <h4>Mayte </h4>
+                                    <p>Área legal y normativas</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-center mt-4">
+                            <button class="btn-neon" id="toggleTeamBtn">
+                                <span class="btn-text">Ver más</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RESEÑAS -->
+                <div class="col-lg-4">
+                    <div class="cyber-card">
+                        <h2 class="section-title">Reseñas</h2>
+                        <div class="reviews-list" id="reviewsList">
+						
+                            <!-- Reseñas visibles :D -->
+                            <div class="review-item">
+                                <div class="review-header">
+                                    <img src="../imagenes/v-opinion.jpeg" alt="avatar" class="review-avatar">
+                                    <div>
+                                        <span class="review-user">@SerialDesignationV</span>
+                                        <div class="stars">★★★★☆</div>
+                                    </div>
+                                </div>
+                                <div class="review-preview">“Hmm… OniCode, ¿eh? No está mal. Tiene ese estilo tecnológico que me gusta… limpio, directo, sin tonterías. Me recuerda a sistemas bien hechos, eficientes… aunque podría ser un poco más… interesante”</div>
+                                <div class="review-full">
+                                    <p>En general… funcional, ordenado y con potencial. Pero si fuera tú, le metería un poco más de caos controlado. Créeme, eso siempre deja huella 😉.</p>
+                                </div>
+                            </div>
+                            <div class="review-item">
+                                <div class="review-header">
+                                    <img src="../imagenes/elvatodelavici-opinion2.jpeg" alt="avatar" class="review-avatar">
+                                    <div>
+                                        <span class="review-user">@Elvatodelavici2.0</span>
+                                        <div class="stars">★★★★★</div>
+                                    </div>
+                                </div>
+                                <div class="review-preview">“Wao, es tan perfecta esta pagina como la rosa de guadalupe”</div>
+                                <div class="review-full">
+                                    <p>Waoss tremenda pagina, se merecen un 10 de Brayan</p>
+                                </div>
+                            </div>
+                            <div class="review-item">
+                                <div class="review-header">
+                                    <img src="../imagenes/miyabi-opinion3.jpeg" alt="avatar" class="review-avatar">
+                                    <div>
+                                        <span class="review-user">@HoshimiMiyabi</span>
+                                        <div class="stars">★★★★</div>
+                                    </div>
+                                </div>
+                                <div class="review-preview">“OniCode… es eficiente. No pierde el tiempo en cosas innecesarias, y eso es algo que respeto. La estructura es clara, directa… cumple con lo que promete”</div>
+                                <div class="review-full">
+                                    <p>El servicio es funcional. Se nota que está pensado para resolver necesidades reales, sin complicaciones. Eso es bueno… pero también significa que debe aspirar a más. La eficiencia no solo es hacer las cosas bien, sino hacerlas mejor que los demás. La experiencia es estable, aunque todavía le falta ese detalle que marque diferencia. Precisión, identidad, carácter… pequeños ajustes pueden elevarlo mucho más</p>
+                                </div>
+                            </div>
+
+                            <div class="reviews-extra" id="reviewsExtra">
+                                <div class="review-item">
+                                    <div class="review-header">
+                                        <img src="../imagenes/Teto-opinion4.jpeg" alt="avatar" class="review-avatar">
+                                        <div>
+                                            <span class="review-user">@Lagordadeteto</span>
+                                            <div class="stars">★★★★★</div>
+                                        </div>
+                                    </div>
+                                    <div class="review-preview">“Es un buen centro de computo, ¿pero sabes que seria mejor?, quemar la escuela</div>
+                                    <div class="review-full">
+                                        <p> Quemen la escuela >:D</p>
+                                    </div>
+                                </div>
+                                <div class="review-item">
+                                    <div class="review-header">
+                                        <img src="../imagenes/Alastor-opinion5.jpeg" alt="avatar" class="review-avatar">
+                                        <div>
+                                            <span class="review-user">@Alastor</span>
+                                            <div class="stars">★★★★☆</div>
+                                        </div>
+                                    </div>
+                                    <div class="review-preview">“¡Oh, qué curioso hallazgo es este ‘OniCode’! Un pequeño rincón digital con una estructura… admirablemente ordenada. Me encanta cuando algo funciona como debe, sin ese molesto desorden humano.”</div>
+                                    <div class="review-full">
+                                        <p>El servicio, debo decir, es bastante… competente. Cumple su propósito, atiende con eficiencia y mantiene todo en su lugar. ¡Delicioso! Aunque… me pregunto, ¿dónde está el espectáculo? Verás, un buen servicio no solo debe funcionar… debe cautivar. Debe atrapar la atención y no soltarla jamás. OniCode tiene la base perfecta, pero le vendría de maravilla un poco más de… encanto memorable</p>
+                                    </div>
+                                </div>
+                                <div class="review-item">
+                                    <div class="review-header">
+                                        <img src="../imagenes/pateishon-opinion6.png" alt="avatar" class="review-avatar">
+                                        <div>
+                                            <span class="review-user">@Pateishon</span>
+                                            <div class="stars">★★★★★</div>
+                                        </div>
+                                    </div>
+                                    <div class="review-preview">“Un servicio muy excelente”</div>
+                                    <div class="review-full">
+                                        <p>Nadie sabe quien vergas soy :'[</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-center mt-4">
+                            <button class="btn-neon" id="toggleReviewsBtn">
+                                <span class="btn-text">Ver más reseñas</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DECORASAO PQ SI :D -->
+                <div class="col-lg-4">
+                    <div class="cyber-card text-center">
+                        <div class="decorative-icons">
+                            <div class="icon-circle">
+                                <img src="../imagenes/icon1.png" alt="Icon 1">
+                            </div>
+                            <div class="icon-circle">
+                                <img src="../imagenes/icon2.png" alt="Icon 2">
+                            </div>
+                        </div>
+						
+                        <!-- Decoración 2 -->
+                        <div class="cyber-decoration">
+                            <div class="neon-line"></div>
+                            <div class="neon-line delayed"></div>
+                        </div>
+
+                        <!-- Dos imágenes redondeadas decorativas -->
+                        <div class="extra-characters">
+                            <img src="../imagenes/personaje1.png" class="extra-img">
+                            <img src="../imagenes/personaje2.png" class="extra-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Derecho-->
+    <footer class="cyber-footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>© 2026 OniCode · <a href="informacion-legal.html">Aviso de privacidad | Términos y condiciones | Reglamento :D </a></p>
+                <img src="../imagenes/logoweb.png" class="footer-logo">
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap link :V  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!--JS -->
+    <script src="../JavaScript/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OniCode</title>
+    <link rel="icon" type="image/png" href="../imagenes/logoweb.png">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style-PRINCIPAL.css">
+</head>
+
+<body>
+
+    <!-- Fondo -->
+    <div class="cyber-grid"></div>
+
+    <!-- Logo -->
+    <header class="cyber-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="../imagenes/logoweb.png" class="logo-img">
+                    <span class="logo-text">OniCode | Privacida,etc</span>
+                </div>
+                <nav class="cyber-nav">
+                    <a href="index.html" class="nav-btn">Inicio</a>
+                    <a href="EQUIPOS.html" class="nav-btn">Equipos e Inventario</a>
+                    <a href="SERVICIOS.html" class="nav-btn">Servicios</a>
+                    <a href="FINANZAS.html" class="nav-btn">Finanzas</a>
+                    <a href="REPORTES.html" class="nav-btn">Reportes</a>
+                </nav>
+                <div class="auth-buttons">
+                    <a href="Contacto.html" class="btn-contact">Contáctanos</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="cyber-grid"></div>
+    <div class="cyber-particles"></div>
+
+    <main class="main-content">
+        <div class="cyber-card" style="max-width:1000px;margin:auto;">
+            <h2 class="section-title">Términos y Condiciones</h2>
+            <div style="display:flex; gap:20px;">
+                <!-- TEXTO -->
+                <div style="flex:3;">
+                    <div id="texto" class="texto-box">
+                        <h3>Aviso de Privacidad</h3>
+                        <h4>InoCode – Centro de Servicios Tecnológicos</h4>
+                        <p>
+                            En InoCode – Centro de Servicios Tecnológicos, nos comprometemos a proteger la privacidad y
+                            los datos personales de nuestros usuarios, clientes y visitantes de nuestra plataforma
+                            digital.
+                            El presente Aviso de Privacidad tiene como finalidad informar cómo se recopilan, utilizan,
+                            almacenan y protegen los datos personales proporcionados por los usuarios que utilizan
+                            nuestros servicios tecnológicos o nuestra plataforma web de gestión del centro de cómputo.
+                        </p>
+                        <h4>Datos personales que se recopilan</h4>
+                        <p>
+                            Para poder ofrecer nuestros servicios de manera eficiente, InoCode puede solicitar los
+                            siguientes datos personales:<br>
+                            • Nombre completo del usuario.<br>
+                            • Correo electrónico.<br>
+                            • Número de identificación o matrícula (en caso de estudiantes).<br>
+                            • Información de acceso al sistema (usuario y contraseña).<br>
+                            • Registro de uso de equipos de cómputo.<br>
+                            • Historial de servicios utilizados.<br>
+                            Estos datos serán recopilados únicamente con fines administrativos y operativos dentro del
+                            centro de cómputo.
+                        </p>
+                        <h4>Finalidad del uso de los datos</h4>
+                        <p>
+                            Los datos personales recopilados serán utilizados para:<br>
+                            • Registrar usuarios dentro del sistema del centro de cómputo.<br>
+                            • Controlar el acceso a los equipos y servicios tecnológicos.<br>
+                            • Administrar el uso del sistema web de gestión.<br>
+                            • Generar reportes de uso del centro de cómputo.<br>
+                            • Mejorar la calidad de los servicios tecnológicos ofrecidos.<br>
+                            • Garantizar la seguridad y correcto funcionamiento de la plataforma.
+                        </p>
+                        <h4>Protección de la información</h4>
+                        <p>
+                            InoCode implementa medidas de seguridad técnicas y administrativas para proteger la
+                            información de los usuarios, tales como:<br>
+                            • Sistemas de autenticación de usuarios.<br>
+                            • Protección de bases de datos.<br>
+                            • Control de accesos administrativos.<br>
+                            • Respaldo periódico de la información.<br>
+                            • Estas medidas tienen como objetivo prevenir el acceso no autorizado, la pérdida o el uso
+                            indebido de los datos personales.
+                        </p>
+                        <h4>Derechos de los usuarios</h4>
+                        <p>
+                            Los usuarios tienen derecho a: <br>
+                            • Acceder a sus datos personales. <br>
+                            • Solicitar la corrección de información incorrecta.<br>
+                            • Solicitar la eliminación de sus datos cuando sea necesario.<br>
+                            • Conocer cómo se utilizan sus datos dentro del sistema.<br>
+                            Para ejercer estos derechos, los usuarios pueden solicitar información directamente con la
+                            administración del centro de cómputo.
+                        </p>
+                        <h4>Cambios en el aviso de privacidad</h4>
+                        <p>
+                            InoCode se reserva el derecho de realizar modificaciones al presente aviso de privacidad
+                            cuando sea necesario para mejorar los servicios o cumplir con nuevas disposiciones legales.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- BOTONES -->
+                <div style="flex:1; display:flex; flex-direction:column; gap:10px;">
+                    <button class="btn-neon" onclick="cambiarTexto(1)">Aviso de Privacidad</button>
+                    <button class="btn-neon" onclick="cambiarTexto(2)">Términos y Condiciones de Uso</button>
+                    <button class="btn-neon" onclick="cambiarTexto(3)">Reglamento Interno del Centro de Cómputo</button>
+                    <button class="btn-neon" onclick="cambiarTexto(4)">Cumplimiento de Normativas Digitales</button>
+                </div>
+
+            </div>
+            <div style="margin-top:70px;"></div>
+        </div>
+    </main>
+
+    <!--Derecho-->
+    <footer class="cyber-footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>© 2026 OniCode · <a href="informacion-legal.html">Aviso de privacidad | Términos y condiciones |
+                        Reglamento :D</a></p>
+                <img src="../imagenes/logoweb.png" class="footer-logo">
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap link :V  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!--JS -->
+    <script src="../JavaScript/script.js"></script>
+</body>
+
+</html>

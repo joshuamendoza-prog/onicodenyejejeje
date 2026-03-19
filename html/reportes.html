@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OniCode</title>
+    <link rel="icon" type="image/png" href="../imagenes/logoweb.png">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style-PRINCIPAL.css">
+</head>
+
+<body>
+
+    <!-- Fondo -->
+    <div class="cyber-grid"></div>
+
+    <!-- Logo -->
+    <header class="cyber-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="../imagenes/logoweb.png" class="logo-img">
+                    <span class="logo-text">OniCode | Reportes</span>
+                </div>
+                <nav class="cyber-nav">
+                    <a href="index.html" class="nav-btn">Inicio</a>
+                    <a href="EQUIPOS.html" class="nav-btn">Equipos e Inventario</a>
+                    <a href="SERVICIOS.html" class="nav-btn">Servicios</a>
+                    <a href="FINANZAS.html" class="nav-btn">Finanzas</a>
+                    <a href="#" class="nav-btn">Reportes</a>
+                </nav>
+                <div class="auth-buttons">
+                    <a href="Contacto.html" class="btn-contact">Contáctanos</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== REPORTES AUTOMÁTICOS ===== -->
+    <section class="main-content">
+        <div class="container">
+
+            <div class="cyber-card" style="height: 500px;">
+
+                <h2 class="section-title">Reportes Automáticos</h2>
+
+                <div class="reporte-resultado mt-4">
+
+                    <!-- FINANZAS -->
+                    <div class="reporte-box">
+                        <h3 class="neon-text">💰 Finanzas</h3>
+                        <p id="repIngresos">Ingresos: $0</p>
+                        <p id="repEgresos">Egresos: $0</p>
+                        <p id="repUtilidad">Utilidad: $0</p>
+                    </div>
+
+                    <!-- INVENTARIO -->
+                    <div class="reporte-box">
+                        <h3 class="neon-text">💻 Inventario</h3>
+                        <p id="repInventario">Equipos registrados: 0</p>
+                    </div>
+
+                    <!-- ACCESOS -->
+                    <div class="reporte-box">
+                        <h3 class="neon-text">👤 Accesos</h3>
+                        <p id="repAccesos">Registros: 0</p>
+                    </div>
+
+                    <div class="reporte-box">
+                        <h3 class="neon-text">♠️ Servicio</h3>
+                        <p id="repServicio">Total de servicio: 0</p>
+                    </div>
+
+                </div>
+                <div class="about-character-Lizzi-yo3" id="floatingCharacter">
+                    <img src="../imagenes/alastor-rosie.png">
+                </div>
+                <div class="about-character-Lizzi-yo4" id="floatingCharacter">
+                    <img src="../imagenes/nifty-vaxter.png">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!--Derecho-->
+    <footer class="cyber-footer" style="margin-top: 14.8%;">
+        <div class="container">
+            <div class="footer-content">
+                <p>© 2026 OniCode · <a href="informacion-legal.html">Aviso de privacidad | Términos y condiciones |
+                        Reglamento :D </a></p>
+                <img src="../imagenes/logoweb.png" class="footer-logo">
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap link :V  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!--JS -->
+    <script src="../JavaScript/script.js"></script>
+    <script src="../JavaScript/script-Equipos.js"></script>
+    <script src="../JavaScript/scriptFinanzas.js"></script>
+    <script src="../JavaScript/scriptREPORTES.js"></script>
+</body>
+
+</html>
